@@ -1,0 +1,67 @@
+.sidebar {
+    width: 285px;
+    background: #141313;
+    color: #fff;
+    height: 100vh;
+    padding: 56px 24px;
+    box-sizing: border-box;
+    position: fixed;
+    left: 0;
+    top: 0;
+}
+
+.sidebar .logo {
+    font-family: 'IBM Plex Serif', serif;
+    font-weight: 700;
+    font-size: 30px;
+    margin-bottom: 40px;
+}
+
+.sidebar .menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px
+}
+
+.sidebar .menu li {
+    cursor: pointer;
+    text-transform: uppercase;
+    font-weight: 600;
+    font-size: 16px
+}
+
+.sidebar .menu li.active {
+    color: #ffd
+}
+
+.sidebar .socials {
+    position: absolute;
+    left: 48px;
+    bottom: 90px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px
+}
+
+.sidebar .icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 999px;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center
+}
+
+.sidebar .copyright {
+    position: absolute;
+    left: 48px;
+    bottom: 20px;
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.8);
+    width: 180px
+}

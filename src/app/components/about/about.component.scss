@@ -1,0 +1,185 @@
+.about-section {
+    padding: 60px 40px;
+    // margin-left: 285px;
+}
+
+.welcome {
+    background: #ffffff;
+    min-height: 100vh;
+}
+
+.welcome-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: start;
+    padding-top: 40px;
+}
+
+.welcome-left {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.welcome-subtitle {
+    font-size: 18px;
+    font-weight: 600;
+    font-style: italic;
+    color: #141313;
+}
+
+.welcome-title {
+    font-size: 48px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #141313;
+    margin: 0;
+    line-height: 1.2;
+    letter-spacing: -1px;
+}
+
+.profile-card {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.profile-image {
+    width: 300px;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.profile-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-info {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.profile-name {
+    font-size: 48px;
+    font-weight: 700;
+    background: linear-gradient(90deg, #cc26d5 0%, #ff41f8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: -1px;
+}
+
+.profile-subtitle {
+    font-size: 24px;
+    font-weight: 500;
+    color: #141313;
+    margin: 0;
+    line-height: 1.3;
+    letter-spacing: -0.5px;
+}
+
+.profile-subtitle .italic {
+    font-weight: 700;
+    font-style: italic;
+}
+
+.welcome-right {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px 20px;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+// Experience section
+.experience {
+    background: linear-gradient(135deg, #cc26d5 0%, #ff41f8 50%, #ff9500 100%);
+    min-height: 100vh;
+    margin-left: 0;
+    padding: 60px 40px 60px calc(285px + 40px);
+}
+
+.experience-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: start;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.experience-left {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    color: #ffffff;
+}
+
+.experience-subtitle {
+    font-size: 18px;
+    font-weight: 600;
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.experience-title {
+    font-size: 48px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin: 0;
+    line-height: 1.2;
+    letter-spacing: -1px;
+    color: #ffffff;
+}
+
+.experience-description {
+    font-size: 18px;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.95);
+    margin: 0;
+}
+
+.experience-right {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+@media (max-width: 1024px) {
+    .about-section {
+        margin-left: 0;
+        padding: 40px 20px;
+    }
+
+    .welcome-container,
+    .experience-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .contact-grid,
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .experience {
+        padding: 60px 20px;
+    }
+}

@@ -1,0 +1,76 @@
+<section class="about-section welcome">
+  <div class="welcome-container">
+    <div class="welcome-left">
+      <div class="welcome-subtitle">Nice to meet you!</div>
+      <h1 class="welcome-title">Welcome to...</h1>
+
+      <div class="profile-card">
+        <div class="profile-image">
+          <img [ngSrc]="heroImg" alt="profile" width="300" height="300" priority />
+        </div>
+        <div class="profile-info">
+          <h2 class="profile-name">FAwzi Sayed</h2>
+          <p class="profile-subtitle">
+            <span class="italic">Product Designer</span>
+            <span>based in</span>
+            <span class="italic">Egypt</span>
+          </p>
+          <ui-button ariaLabel="Download CV">Download CV</ui-button>
+        </div>
+      </div>
+    </div>
+
+    <div class="welcome-right">
+      <div class="contact-grid">
+        @for (item of contactItems(); track item.label) {
+          <app-contact-info [icon]="item.icon" [label]="item.label" [value]="item.value" />
+        }
+      </div>
+
+      <div class="stats-grid">
+        <app-stat-card
+          [number]="'10+'"
+          [label]="'Years'"
+          [sublabel]="'experience...'"
+          [description]="
+            'Hello there! My name is Jacob Jones. I am a web designer & developer, and I am very passionate and dedicated to my work.'
+          "
+        />
+        <app-stat-card
+          [number]="'14'"
+          [label]="'Clients'"
+          [sublabel]="'Worldwide...'"
+          [description]="
+            'With 10+ years experience as a professional a graphic designer, I have acquired the skills and knowledge necessary to make your project a success.'
+          "
+        />
+      </div>
+
+      <app-quote-card [quoteText]="quoteText()" />
+    </div>
+  </div>
+</section>
+
+<section class="about-section experience">
+  <div class="experience-container">
+    <div class="experience-left">
+      <div class="experience-subtitle">Experience</div>
+      <h2 class="experience-title">My experience</h2>
+      <p class="experience-description">
+        Hello there! My name is Jacob Jones. I am a web designer & developer, and I'm very
+        passionate and dedicated to my work.
+      </p>
+      <ui-button ariaLabel="Download resume">Download my resume</ui-button>
+    </div>
+
+    <div class="experience-right">
+      @for (exp of experiences(); track exp.company) {
+        <app-experience-item
+          [company]="exp.company"
+          [title]="exp.title"
+          [timeline]="exp.timeline"
+        />
+      }
+    </div>
+  </div>
+</section>

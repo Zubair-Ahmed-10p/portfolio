@@ -1,0 +1,13 @@
+:host {
+    font-family: 'IBM Plex Sans', sans-serif;
+}
+
+.app-main {
+    margin-left: 285px;
+}
+
+@media (max-width: 900px) {
+    .app-main {
+        margin-left: 0;
+    }
+}
